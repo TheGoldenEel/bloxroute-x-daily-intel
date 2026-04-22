@@ -1,0 +1,21 @@
+{
+  "name": "bloxroute-x-daily-intel",
+  "version": "1.0.0",
+  "description": "Daily X intelligence + tweet recommendations for bloXroute",
+  "main": "src/main.js",
+  "scripts": {
+    "run-once": "node src/main.js run-once",
+    "schedule": "node src/main.js schedule"
+  },
+  "keywords": [
+    "x",
+    "twitter",
+    "bloxroute",
+    "intel"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3"
+  }
+}
